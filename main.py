@@ -1,20 +1,22 @@
 """Emit one panicked excuse text for a boss.
 
-Board type: joke. Premise: the sender has overslept by two hours
-and now faces a second, physical problem before leaving home.
-Assumption broken: house keys are where they were left. Connector:
-the dog is sitting guard over the burial spot. Reinterpretation:
-the dog is not a pet in this moment but a proud vault, and the
-sender is already digging, which keeps the message flustered and
-believable instead of a stock alarm joke. An ETA digit anchors it
-as a real text. The line is 23 words, inside the 25-word brief.
+Board type: joke. Premise: the message thread already holds a
+6:12 promise of earliness that the sender does not remember
+sending. Assumption broken: one person controls their own
+texts. Connector: sleep-me sent the promise. Reinterpretation:
+two employees share one body, and awake-me inherits both the
+promise and the panic, down to the single sock he managed.
+Digit anchors
+6:12 and ETA 15 keep it a real flustered text. The line is
+22 words, inside the 25-word brief.
 """
 
 import os
 
 TEXT = (
-    "So sorry - woke two hours late. My dog buried my keys and "
-    "guards the spot like a proud vault. Digging now, ETA 15."
+    "Sorry, check my 6:12 text promising I'd be early. "
+    "Sleep-me sent it; awake-me woke two hours late, "
+    "one sock on. ETA 15."
 )
 
 
